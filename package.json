@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@pulumi/aws": "^6.0.0",
-    "@pulumi/pulumi": "^3.209.0"
+    "@pulumi/pulumi": "^3.221.0"
   },
   "keywords": [],
   "author": "",
